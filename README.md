@@ -174,3 +174,5 @@ See [HDL User Guide](https://analogdevicesinc.github.io/hdl/user_guide/build_hdl
 for a more detailed guide.
 
 - Add a small delay between retries to avoid thundering herd
+
+- Adjust the queue size to prevent drops under burst traffic
