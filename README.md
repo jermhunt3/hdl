@@ -172,3 +172,5 @@ cab be found here:
 
 See [HDL User Guide](https://analogdevicesinc.github.io/hdl/user_guide/build_hdl.html)
 for a more detailed guide.
+
+- Add a small delay between retries to avoid thundering herd
