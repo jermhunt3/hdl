@@ -176,3 +176,5 @@ for a more detailed guide.
 - Add a small delay between retries to avoid thundering herd
 
 - Adjust the queue size to prevent drops under burst traffic
+
+- Simplify the build script by using the same steps for dev and prod
