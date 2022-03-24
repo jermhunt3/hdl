@@ -6,3 +6,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Update the API docs with the new query parameters and examples
+
+# Bump dependency to get the security fix for the reported CVE
