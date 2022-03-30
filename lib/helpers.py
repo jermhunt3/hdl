@@ -4,3 +4,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Implement a simple health check endpoint for the load balancer
+
+# Handle timeout gracefully and return a clear error to the caller

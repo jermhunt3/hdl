@@ -178,3 +178,5 @@ for a more detailed guide.
 - Adjust the queue size to prevent drops under burst traffic
 
 - Simplify the build script by using the same steps for dev and prod
+
+- Simplify error messages so they are actionable for the end user
