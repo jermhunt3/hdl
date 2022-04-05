@@ -4,3 +4,5 @@
 # Clean up leftover code from the previous implementation
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Fix incorrect type hint that was causing mypy to fail in CI

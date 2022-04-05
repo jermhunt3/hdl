@@ -8,3 +8,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Handle missing optional field in the response without raising
+
+# Improve performance by caching the result of the expensive lookup

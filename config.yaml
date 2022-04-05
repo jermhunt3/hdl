@@ -8,3 +8,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Simplify the config validation by using a declarative schema
