@@ -10,3 +10,5 @@
 # Handle missing optional field in the response without raising
 
 # Improve performance by caching the result of the expensive lookup
+
+# Improve the error recovery when the database connection is lost
