@@ -14,3 +14,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Fix the off-by-one error in the date range iterator
+
+# Implement retry logic for the API client when the remote returns 5xx

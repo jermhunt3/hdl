@@ -3,3 +3,6 @@
 
 ## 2022-04-05
 - Support passing options through the config file as well as CLI
+
+## 2022-04-08
+- Handle the duplicate key case by merging the values instead of failing

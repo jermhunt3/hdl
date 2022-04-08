@@ -180,3 +180,5 @@ for a more detailed guide.
 - Simplify the build script by using the same steps for dev and prod
 
 - Simplify error messages so they are actionable for the end user
+
+- Clean up leftover code from the previous implementation
