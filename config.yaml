@@ -12,3 +12,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Remove redundant check that was already covered by the validator
+
+# Correct the default value for the feature flag in production
