@@ -12,3 +12,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Improve the error recovery when the database connection is lost
+
+# Fix the off-by-one error in the date range iterator
