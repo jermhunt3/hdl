@@ -6,3 +6,6 @@
 
 ## 2022-04-08
 - Handle the duplicate key case by merging the values instead of failing
+
+## 2022-04-08
+- Remove the feature flag now that the feature is fully rolled out
