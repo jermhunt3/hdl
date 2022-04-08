@@ -6,3 +6,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Clean up the commented-out code that was left from debugging
