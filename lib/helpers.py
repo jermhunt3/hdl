@@ -8,3 +8,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Clean up the commented-out code that was left from debugging
+
+# Simplify the config validation by using a declarative schema

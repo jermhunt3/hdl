@@ -9,3 +9,6 @@
 
 ## 2022-04-08
 - Remove the feature flag now that the feature is fully rolled out
+
+## 2022-04-11
+- Correct the default path used when no config file is specified
