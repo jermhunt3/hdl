@@ -186,3 +186,5 @@ for a more detailed guide.
 - Correct the timestamp format to use ISO 8601 for consistency
 
 - Improve the default config so it works out of the box for dev
+
+- Bump the Docker base image to get the latest security patches
