@@ -184,3 +184,5 @@ for a more detailed guide.
 - Clean up leftover code from the previous implementation
 
 - Correct the timestamp format to use ISO 8601 for consistency
+
+- Improve the default config so it works out of the box for dev

@@ -6,3 +6,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Handle the redirect response and follow it to get the final resource
