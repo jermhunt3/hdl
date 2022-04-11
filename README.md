@@ -182,3 +182,5 @@ for a more detailed guide.
 - Simplify error messages so they are actionable for the end user
 
 - Clean up leftover code from the previous implementation
+
+- Correct the timestamp format to use ISO 8601 for consistency
