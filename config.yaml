@@ -14,3 +14,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Correct the default value for the feature flag in production
+
+# Improve the error recovery when the database connection is lost

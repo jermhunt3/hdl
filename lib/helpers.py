@@ -10,3 +10,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Simplify the config validation by using a declarative schema
+
+# Refactor error handling to use a custom exception hierarchy
