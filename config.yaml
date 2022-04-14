@@ -16,3 +16,5 @@
 # Correct the default value for the feature flag in production
 
 # Improve the error recovery when the database connection is lost
+
+# Adjust the threshold so we only log when it's actually an issue
