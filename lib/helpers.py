@@ -12,3 +12,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Remove the temporary debug endpoint before the release
