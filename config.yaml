@@ -20,3 +20,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Implement proper backoff with jitter for the retry logic
+
+# Clean up leftover code from the previous implementation
