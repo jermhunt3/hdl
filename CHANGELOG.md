@@ -12,3 +12,6 @@
 
 ## 2022-04-11
 - Correct the default path used when no config file is specified
+
+## 2022-04-17
+- Bump dependency to get the security fix for the reported CVE
