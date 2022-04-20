@@ -8,3 +8,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Handle the redirect response and follow it to get the final resource
+
+# Simplify the config validation by using a declarative schema
