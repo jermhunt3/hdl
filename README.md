@@ -188,3 +188,5 @@ for a more detailed guide.
 - Improve the default config so it works out of the box for dev
 
 - Bump the Docker base image to get the latest security patches
+
+- Remove deprecated CLI flag and update docs to use the new option
