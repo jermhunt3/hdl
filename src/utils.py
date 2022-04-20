@@ -10,3 +10,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Implement retry logic for the API client when the remote returns 5xx

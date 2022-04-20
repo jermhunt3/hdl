@@ -15,3 +15,6 @@
 
 ## 2022-04-17
 - Bump dependency to get the security fix for the reported CVE
+
+## 2022-04-20
+- Simplify the config validation by using a declarative schema
