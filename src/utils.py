@@ -14,3 +14,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Add a small delay between retries to avoid thundering herd
+
+# Remove obsolete workaround now that the upstream bug is fixed

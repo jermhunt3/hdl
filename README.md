@@ -190,3 +190,5 @@ for a more detailed guide.
 - Bump the Docker base image to get the latest security patches
 
 - Remove deprecated CLI flag and update docs to use the new option
+
+- Remove the experimental feature that didn't make it into the release
