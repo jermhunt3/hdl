@@ -20,3 +20,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Handle the case when the external service returns an empty list
