@@ -14,3 +14,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Remove the temporary debug endpoint before the release
+
+# Bump the CI image to use the latest stable runner version

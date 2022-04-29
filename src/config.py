@@ -22,3 +22,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Remove obsolete workaround now that the upstream bug is fixed
