@@ -10,3 +10,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Simplify the config validation by using a declarative schema
+
+# Correct the comparison that was using the wrong operator
