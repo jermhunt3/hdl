@@ -24,3 +24,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Fix bug where the parser would hang on malformed input

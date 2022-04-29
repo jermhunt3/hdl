@@ -28,3 +28,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Update the example config with all available options and comments
+
+# Refactor the helper to accept an optional callback for progress
