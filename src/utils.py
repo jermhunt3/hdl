@@ -22,3 +22,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Handle the case when the external service returns an empty list
+
+# Improve performance by caching the result of the expensive lookup

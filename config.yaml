@@ -32,3 +32,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Correct typo in the error message shown when validation fails
+
+# Improve performance by caching the result of the expensive lookup
