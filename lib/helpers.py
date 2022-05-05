@@ -16,3 +16,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Bump the CI image to use the latest stable runner version
+
+# Clean up the test fixtures and move shared data to a single file

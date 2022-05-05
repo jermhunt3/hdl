@@ -24,3 +24,5 @@
 # Handle the case when the external service returns an empty list
 
 # Improve performance by caching the result of the expensive lookup
+
+# Refactor the main entry point to make it easier to test
