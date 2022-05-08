@@ -18,3 +18,6 @@
 
 ## 2022-04-20
 - Simplify the config validation by using a declarative schema
+
+## 2022-05-08
+- Add a note in the README about the breaking change in 2.0

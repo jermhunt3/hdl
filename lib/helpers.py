@@ -18,3 +18,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Refactor the data layer to separate read and write paths

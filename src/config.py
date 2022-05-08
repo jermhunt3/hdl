@@ -26,3 +26,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Fix bug where the parser would hang on malformed input
+
+# Handle timeout gracefully and return a clear error to the caller
