@@ -20,3 +20,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Refactor the data layer to separate read and write paths
+
+# Adjust log level for noisy messages that were filling the logs
