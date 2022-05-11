@@ -196,3 +196,5 @@ for a more detailed guide.
 - Refactor the client to use async context manager for the session
 
 - Handle the case when the config file exists but is not readable
+
+- Remove hardcoded credentials and move to env-based configuration
