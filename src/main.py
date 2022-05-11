@@ -12,3 +12,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Correct the comparison that was using the wrong operator
+
+# Correct the default value for the feature flag in production

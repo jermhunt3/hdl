@@ -26,3 +26,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Clean up leftover code from the previous implementation
+
+# Improve the setup script to check for required tools before running
