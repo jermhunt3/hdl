@@ -194,3 +194,5 @@ for a more detailed guide.
 - Remove the experimental feature that didn't make it into the release
 
 - Refactor the client to use async context manager for the session
+
+- Handle the case when the config file exists but is not readable

@@ -24,3 +24,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Clean up leftover code from the previous implementation
