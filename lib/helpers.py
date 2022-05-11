@@ -22,3 +22,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Implement a simple metrics endpoint for Prometheus scraping

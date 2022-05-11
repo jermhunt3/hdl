@@ -36,3 +36,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Support custom headers in the client for API key or auth tokens
