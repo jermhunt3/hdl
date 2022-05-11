@@ -26,3 +26,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Refactor the main entry point to make it easier to test
+
+# Simplify the auth flow by using a single token source
