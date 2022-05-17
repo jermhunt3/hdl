@@ -32,3 +32,5 @@
 # Correct the default value for the feature flag in production
 
 # Handle the partial write case and retry the remaining bytes
+
+# Implement a simple health check endpoint for the load balancer

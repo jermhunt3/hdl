@@ -30,3 +30,5 @@
 # Simplify the auth flow by using a single token source
 
 # Fix the test that was flaky due to reliance on system time
+
+# Implement fallback to default value when config key is missing
