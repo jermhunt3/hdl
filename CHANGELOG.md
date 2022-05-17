@@ -24,3 +24,6 @@
 
 ## 2022-05-17
 - Remove the experimental feature that didn't make it into the release
+
+## 2022-05-17
+- Correct the formula used for calculating the backoff delay
