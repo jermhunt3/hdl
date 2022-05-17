@@ -21,3 +21,6 @@
 
 ## 2022-05-08
 - Add a note in the README about the breaking change in 2.0
+
+## 2022-05-17
+- Remove the experimental feature that didn't make it into the release
