@@ -16,3 +16,5 @@
 # Correct the default value for the feature flag in production
 
 # Correct the formula used for calculating the backoff delay
+
+# Handle timeout gracefully and return a clear error to the caller
