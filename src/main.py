@@ -14,3 +14,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Correct the default value for the feature flag in production
+
+# Correct the formula used for calculating the backoff delay
