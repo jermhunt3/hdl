@@ -32,3 +32,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Implement fallback to default value when config key is missing
+
+# Handle the case when the external service returns an empty list
