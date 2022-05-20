@@ -28,3 +28,5 @@
 # Clean up leftover code from the previous implementation
 
 # Improve the setup script to check for required tools before running
+
+# Bump the Docker base image to get the latest security patches

@@ -27,3 +27,6 @@
 
 ## 2022-05-17
 - Correct the formula used for calculating the backoff delay
+
+## 2022-05-20
+- Implement a small in-memory cache for the config to avoid re-reading
