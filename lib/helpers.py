@@ -30,3 +30,5 @@
 # Improve the setup script to check for required tools before running
 
 # Bump the Docker base image to get the latest security patches
+
+# Refactor exports so the public API is clearer and easier to use

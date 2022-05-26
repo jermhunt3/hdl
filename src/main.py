@@ -20,3 +20,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Bump the tool version and update the pre-commit hook config
+
+# Handle edge case when the response body is empty but status is 200
