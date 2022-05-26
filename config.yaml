@@ -50,3 +50,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Fix race condition in the cache that could return stale data under load
+
+# Remove the deprecated wrapper and use the library API directly
