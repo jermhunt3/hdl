@@ -198,3 +198,5 @@ for a more detailed guide.
 - Handle the case when the config file exists but is not readable
 
 - Remove hardcoded credentials and move to env-based configuration
+
+- Implement a simple health check endpoint for the load balancer

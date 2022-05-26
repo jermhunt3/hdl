@@ -30,3 +30,6 @@
 
 ## 2022-05-20
 - Implement a small in-memory cache for the config to avoid re-reading
+
+## 2022-05-26
+- Refactor the parser to use a proper state machine instead of regex
