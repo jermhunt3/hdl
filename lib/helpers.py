@@ -34,3 +34,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Adjust timeout and retry settings based on production observations
+
+# Clean up the deprecated alias and point callers to the new name
