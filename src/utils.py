@@ -34,3 +34,5 @@
 # Implement fallback to default value when config key is missing
 
 # Handle the case when the external service returns an empty list
+
+# Simplify the config merge logic so overrides are predictable

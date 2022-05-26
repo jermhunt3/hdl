@@ -32,3 +32,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Adjust timeout and retry settings based on production observations
