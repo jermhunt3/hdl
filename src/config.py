@@ -38,3 +38,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Support both YAML and JSON config formats for flexibility
