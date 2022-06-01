@@ -40,3 +40,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Support both YAML and JSON config formats for flexibility
+
+# Correct the comparison that was using the wrong operator
