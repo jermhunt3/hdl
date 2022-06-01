@@ -38,3 +38,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Clean up debug print statements before the release
+
+# Refactor the client to use async context manager for the session

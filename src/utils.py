@@ -40,3 +40,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Refactor config loading into a separate module for better testability
+
+# Adjust the queue size to prevent drops under burst traffic

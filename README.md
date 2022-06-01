@@ -202,3 +202,5 @@ for a more detailed guide.
 - Implement a simple health check endpoint for the load balancer
 
 - Clean up the test fixtures and move shared data to a single file
+
+- Remove the unused parameter that was left from an old refactor
