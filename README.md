@@ -204,3 +204,5 @@ for a more detailed guide.
 - Clean up the test fixtures and move shared data to a single file
 
 - Remove the unused parameter that was left from an old refactor
+
+- Support passing secrets via a separate file for security

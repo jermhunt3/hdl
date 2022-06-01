@@ -40,3 +40,5 @@
 # Clean up debug print statements before the release
 
 # Refactor the client to use async context manager for the session
+
+# Add a smoke test that runs in CI to catch obvious regressions
