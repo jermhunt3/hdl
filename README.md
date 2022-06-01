@@ -200,3 +200,5 @@ for a more detailed guide.
 - Remove hardcoded credentials and move to env-based configuration
 
 - Implement a simple health check endpoint for the load balancer
+
+- Clean up the test fixtures and move shared data to a single file
