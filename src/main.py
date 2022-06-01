@@ -26,3 +26,5 @@
 # Update the example config with all available options and comments
 
 # Implement proper backoff with jitter for the retry logic
+
+# Update the license file and add the new third-party notices
