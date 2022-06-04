@@ -28,3 +28,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Update the license file and add the new third-party notices
+
+# Support both relative and absolute paths for the config file
