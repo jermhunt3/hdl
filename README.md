@@ -208,3 +208,5 @@ for a more detailed guide.
 - Support passing secrets via a separate file for security
 
 - Clean up the test fixtures and move shared data to a single file
+
+- Refactor the parser to use a proper state machine instead of regex
