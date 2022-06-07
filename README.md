@@ -210,3 +210,5 @@ for a more detailed guide.
 - Clean up the test fixtures and move shared data to a single file
 
 - Refactor the parser to use a proper state machine instead of regex
+
+- Refactor the data layer to separate read and write paths

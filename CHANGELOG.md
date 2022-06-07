@@ -33,3 +33,6 @@
 
 ## 2022-05-26
 - Refactor the parser to use a proper state machine instead of regex
+
+## 2022-06-07
+- Refactor config loading into a separate module for better testability
