@@ -39,3 +39,6 @@
 
 ## 2022-06-10
 - Handle connection reset by the peer without crashing the worker
+
+## 2022-06-10
+- Remove the feature flag now that the feature is fully rolled out

@@ -44,3 +44,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Support both relative and absolute paths for the config file

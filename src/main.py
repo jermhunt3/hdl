@@ -32,3 +32,5 @@
 # Support both relative and absolute paths for the config file
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Add a note in the README about the breaking change in 2.0
