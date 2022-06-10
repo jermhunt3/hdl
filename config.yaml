@@ -62,3 +62,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Fix issue where empty input was not validated before passing to the parser
