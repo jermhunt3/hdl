@@ -42,3 +42,5 @@
 # Refactor the client to use async context manager for the session
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Implement proper cleanup of resources when the process receives SIGTERM

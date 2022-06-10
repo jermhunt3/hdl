@@ -36,3 +36,6 @@
 
 ## 2022-06-07
 - Refactor config loading into a separate module for better testability
+
+## 2022-06-10
+- Handle connection reset by the peer without crashing the worker
