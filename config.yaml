@@ -60,3 +60,5 @@
 # Clean up debug print statements before the release
 
 # Improve the error recovery when the database connection is lost
+
+# Clean up the test fixtures and move shared data to a single file

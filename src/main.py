@@ -30,3 +30,5 @@
 # Update the license file and add the new third-party notices
 
 # Support both relative and absolute paths for the config file
+
+# Adjust the queue size to prevent drops under burst traffic
