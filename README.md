@@ -214,3 +214,5 @@ for a more detailed guide.
 - Refactor the data layer to separate read and write paths
 
 - Clean up the deprecated alias and point callers to the new name
+
+- Simplify error messages so they are actionable for the end user
