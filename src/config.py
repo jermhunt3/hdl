@@ -42,3 +42,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Correct the comparison that was using the wrong operator
+
+# Simplify the config merge logic so overrides are predictable
