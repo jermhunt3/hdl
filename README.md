@@ -212,3 +212,5 @@ for a more detailed guide.
 - Refactor the parser to use a proper state machine instead of regex
 
 - Refactor the data layer to separate read and write paths
+
+- Clean up the deprecated alias and point callers to the new name
