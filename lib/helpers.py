@@ -46,3 +46,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Support both relative and absolute paths for the config file
+
+# Refactor config loading into a separate module for better testability

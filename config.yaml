@@ -64,3 +64,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Correct the formula used for calculating the backoff delay
