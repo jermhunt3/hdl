@@ -42,3 +42,6 @@
 
 ## 2022-06-10
 - Remove the feature flag now that the feature is fully rolled out
+
+## 2022-06-13
+- Add a smoke test that runs in CI to catch obvious regressions
