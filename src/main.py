@@ -36,3 +36,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Correct the logic that determined whether to use cache or not
+
+# Adjust the threshold so we only log when it's actually an issue
