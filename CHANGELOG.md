@@ -45,3 +45,6 @@
 
 ## 2022-06-13
 - Add a smoke test that runs in CI to catch obvious regressions
+
+## 2022-06-19
+- Handle the redirect response and follow it to get the final resource

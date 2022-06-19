@@ -44,3 +44,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Update documentation to reflect the new API and usage examples
+
+# Correct the formula used for calculating the backoff delay
