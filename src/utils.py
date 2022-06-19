@@ -46,3 +46,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Correct the formula used for calculating the backoff delay
+
+# Fix the test that was flaky due to reliance on system time

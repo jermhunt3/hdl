@@ -48,3 +48,6 @@
 
 ## 2022-06-19
 - Handle the redirect response and follow it to get the final resource
+
+## 2022-06-19
+- Implement basic rate limiting to avoid overwhelming the downstream service
