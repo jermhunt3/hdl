@@ -60,3 +60,6 @@
 
 ## 2022-06-22
 - Remove hardcoded credentials and move to env-based configuration
+
+## 2022-06-22
+- Add a comment explaining why we disable the linter on this line

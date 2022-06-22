@@ -216,3 +216,5 @@ for a more detailed guide.
 - Clean up the deprecated alias and point callers to the new name
 
 - Simplify error messages so they are actionable for the end user
+
+- Add a note in the README about the breaking change in 2.0
