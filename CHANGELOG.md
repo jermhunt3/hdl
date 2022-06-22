@@ -51,3 +51,6 @@
 
 ## 2022-06-19
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+## 2022-06-22
+- Simplify the config merge logic so overrides are predictable
