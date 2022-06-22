@@ -54,3 +54,6 @@
 
 ## 2022-06-22
 - Simplify the config merge logic so overrides are predictable
+
+## 2022-06-22
+- Fix incorrect type hint that was causing mypy to fail in CI
