@@ -57,3 +57,6 @@
 
 ## 2022-06-22
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+## 2022-06-22
+- Remove hardcoded credentials and move to env-based configuration
