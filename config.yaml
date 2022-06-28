@@ -68,3 +68,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Fix race condition in the cache that could return stale data under load

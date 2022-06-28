@@ -52,3 +52,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Add validation for the config schema before applying settings
