@@ -218,3 +218,5 @@ for a more detailed guide.
 - Simplify error messages so they are actionable for the end user
 
 - Add a note in the README about the breaking change in 2.0
+
+- Handle the case when the config file exists but is not readable

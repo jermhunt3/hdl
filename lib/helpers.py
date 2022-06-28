@@ -52,3 +52,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Simplify the validation flow by reusing the same schema
+
+# Update the changelog with the fixes included in this release
