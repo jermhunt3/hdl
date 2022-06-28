@@ -63,3 +63,6 @@
 
 ## 2022-06-22
 - Add a comment explaining why we disable the linter on this line
+
+## 2022-06-28
+- Clean up debug print statements before the release
