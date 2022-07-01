@@ -40,3 +40,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Handle the case when the external service returns an empty list
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
