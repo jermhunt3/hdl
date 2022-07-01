@@ -54,3 +54,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Update the changelog with the fixes included in this release
+
+# Update the deployment docs with the new environment variables

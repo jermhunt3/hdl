@@ -38,3 +38,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Handle the case when the external service returns an empty list
