@@ -72,3 +72,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Support environment-specific overrides via separate config files
