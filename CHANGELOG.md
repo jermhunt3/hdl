@@ -66,3 +66,6 @@
 
 ## 2022-06-28
 - Clean up debug print statements before the release
+
+## 2022-07-04
+- Handle the redirect response and follow it to get the final resource
