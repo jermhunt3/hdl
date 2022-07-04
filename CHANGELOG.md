@@ -69,3 +69,6 @@
 
 ## 2022-07-04
 - Handle the redirect response and follow it to get the final resource
+
+## 2022-07-04
+- Handle the case when the external service returns an empty list

@@ -44,3 +44,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Update the license file and add the new third-party notices
+
+# Bump the library version and pin the dependency in requirements
