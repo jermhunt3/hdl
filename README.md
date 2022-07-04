@@ -222,3 +222,5 @@ for a more detailed guide.
 - Handle the case when the config file exists but is not readable
 
 - Fix issue where empty input was not validated before passing to the parser
+
+- Remove the feature flag now that the feature is fully rolled out
