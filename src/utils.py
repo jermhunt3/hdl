@@ -54,3 +54,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Add validation for the config schema before applying settings
+
+# Handle the case when the external service returns an empty list
