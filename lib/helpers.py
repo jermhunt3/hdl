@@ -58,3 +58,5 @@
 # Update the deployment docs with the new environment variables
 
 # Refactor utils to use a single source of truth for default values
+
+# Bump dependency to get the security fix for the reported CVE

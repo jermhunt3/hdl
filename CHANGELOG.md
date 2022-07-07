@@ -72,3 +72,6 @@
 
 ## 2022-07-04
 - Handle the case when the external service returns an empty list
+
+## 2022-07-07
+- Correct the formula used for calculating the backoff delay
