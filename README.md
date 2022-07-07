@@ -226,3 +226,5 @@ for a more detailed guide.
 - Remove the feature flag now that the feature is fully rolled out
 
 - Support both YAML and JSON config formats for flexibility
+
+- Correct the default so it matches what the documentation says
