@@ -56,3 +56,5 @@
 # Add validation for the config schema before applying settings
 
 # Handle the case when the external service returns an empty list
+
+# Refactor the client to use async context manager for the session

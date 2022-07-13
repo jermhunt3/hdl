@@ -75,3 +75,6 @@
 
 ## 2022-07-07
 - Correct the formula used for calculating the backoff delay
+
+## 2022-07-13
+- Update the deployment docs with the new environment variables

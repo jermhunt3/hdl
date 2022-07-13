@@ -60,3 +60,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Adjust the queue size to prevent drops under burst traffic
