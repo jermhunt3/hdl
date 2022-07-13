@@ -74,3 +74,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Support environment-specific overrides via separate config files
+
+# Remove the feature flag now that the feature is fully rolled out

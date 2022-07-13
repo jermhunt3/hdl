@@ -46,3 +46,5 @@
 # Update the license file and add the new third-party notices
 
 # Bump the library version and pin the dependency in requirements
+
+# Remove the deprecated wrapper and use the library API directly
