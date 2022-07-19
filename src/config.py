@@ -50,3 +50,5 @@
 # Update the license file and add the new third-party notices
 
 # Implement proper backoff with jitter for the retry logic
+
+# Add a small delay between retries to avoid thundering herd

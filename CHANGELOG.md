@@ -84,3 +84,6 @@
 
 ## 2022-07-19
 - Implement request ID propagation for better tracing across services
+
+## 2022-07-19
+- Remove redundant check that was already covered by the validator

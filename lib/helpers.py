@@ -62,3 +62,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Handle the case when the config file exists but is not readable
