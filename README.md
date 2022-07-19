@@ -228,3 +228,5 @@ for a more detailed guide.
 - Support both YAML and JSON config formats for flexibility
 
 - Correct the default so it matches what the documentation says
+
+- Fix bug where the parser would hang on malformed input

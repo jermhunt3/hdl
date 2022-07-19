@@ -48,3 +48,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Improve error message when the required env var is not set
