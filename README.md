@@ -230,3 +230,5 @@ for a more detailed guide.
 - Correct the default so it matches what the documentation says
 
 - Fix bug where the parser would hang on malformed input
+
+- Adjust timeout and retry settings based on production observations

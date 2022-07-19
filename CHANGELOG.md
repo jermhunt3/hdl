@@ -81,3 +81,6 @@
 
 ## 2022-07-19
 - Correct the docstring to match the actual behavior of the function
+
+## 2022-07-19
+- Implement request ID propagation for better tracing across services

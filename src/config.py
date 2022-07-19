@@ -48,3 +48,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Update the license file and add the new third-party notices
+
+# Implement proper backoff with jitter for the retry logic
