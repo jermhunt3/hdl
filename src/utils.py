@@ -58,3 +58,5 @@
 # Handle the case when the external service returns an empty list
 
 # Refactor the client to use async context manager for the session
+
+# Refactor the helper to accept an optional callback for progress
