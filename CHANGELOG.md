@@ -78,3 +78,6 @@
 
 ## 2022-07-13
 - Update the deployment docs with the new environment variables
+
+## 2022-07-19
+- Correct the docstring to match the actual behavior of the function
