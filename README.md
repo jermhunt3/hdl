@@ -232,3 +232,5 @@ for a more detailed guide.
 - Fix bug where the parser would hang on malformed input
 
 - Adjust timeout and retry settings based on production observations
+
+- Fix bug where the parser would hang on malformed input

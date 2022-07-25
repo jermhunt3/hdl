@@ -60,3 +60,5 @@
 # Refactor the client to use async context manager for the session
 
 # Refactor the helper to accept an optional callback for progress
+
+# Clean up the test fixtures and move shared data to a single file
