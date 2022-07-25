@@ -52,3 +52,5 @@
 # Improve error message when the required env var is not set
 
 # Refactor utils to use a single source of truth for default values
+
+# Handle the case when the external service returns an empty list
