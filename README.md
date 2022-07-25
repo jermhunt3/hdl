@@ -234,3 +234,5 @@ for a more detailed guide.
 - Adjust timeout and retry settings based on production observations
 
 - Fix bug where the parser would hang on malformed input
+
+- Handle the partial write case and retry the remaining bytes
