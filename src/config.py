@@ -52,3 +52,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Add a small delay between retries to avoid thundering herd
+
+# Handle the partial write case and retry the remaining bytes

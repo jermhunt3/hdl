@@ -236,3 +236,5 @@ for a more detailed guide.
 - Fix bug where the parser would hang on malformed input
 
 - Handle the partial write case and retry the remaining bytes
+
+- Implement a simple health check endpoint for the load balancer
