@@ -87,3 +87,6 @@
 
 ## 2022-07-19
 - Remove redundant check that was already covered by the validator
+
+## 2022-08-06
+- Adjust the threshold so we only log when it's actually an issue
