@@ -240,3 +240,5 @@ for a more detailed guide.
 - Implement a simple health check endpoint for the load balancer
 
 - Adjust the pool size to match the actual concurrency we need
+
+- Improve the default config so it works out of the box for dev

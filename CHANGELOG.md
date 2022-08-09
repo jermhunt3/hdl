@@ -90,3 +90,6 @@
 
 ## 2022-08-06
 - Adjust the threshold so we only log when it's actually an issue
+
+## 2022-08-09
+- Implement proper cleanup of resources when the process receives SIGTERM
