@@ -242,3 +242,5 @@ for a more detailed guide.
 - Adjust the pool size to match the actual concurrency we need
 
 - Improve the default config so it works out of the box for dev
+
+- Refactor the helper to accept an optional callback for progress

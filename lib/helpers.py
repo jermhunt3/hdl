@@ -72,3 +72,5 @@
 # Support both relative and absolute paths for the config file
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Correct typo in the error message shown when validation fails
