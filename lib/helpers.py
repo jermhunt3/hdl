@@ -74,3 +74,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Correct typo in the error message shown when validation fails
+
+# Remove deprecated CLI flag and update docs to use the new option

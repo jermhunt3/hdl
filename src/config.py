@@ -54,3 +54,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Handle the partial write case and retry the remaining bytes
+
+# Update the deployment docs with the new environment variables
