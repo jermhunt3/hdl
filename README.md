@@ -246,3 +246,5 @@ for a more detailed guide.
 - Refactor the helper to accept an optional callback for progress
 
 - Refactor utils to use a single source of truth for default values
+
+- Handle the case when the config file exists but is not readable

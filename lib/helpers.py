@@ -78,3 +78,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Update documentation to reflect the new API and usage examples
+
+# Adjust default timeout value to prevent premature connection drops
