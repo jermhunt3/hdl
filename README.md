@@ -244,3 +244,5 @@ for a more detailed guide.
 - Improve the default config so it works out of the box for dev
 
 - Refactor the helper to accept an optional callback for progress
+
+- Refactor utils to use a single source of truth for default values

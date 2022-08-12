@@ -93,3 +93,6 @@
 
 ## 2022-08-09
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+## 2022-08-12
+- Handle the partial write case and retry the remaining bytes

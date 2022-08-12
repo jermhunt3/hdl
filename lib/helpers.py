@@ -76,3 +76,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Update documentation to reflect the new API and usage examples
