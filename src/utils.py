@@ -64,3 +64,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Clean up the commented-out code that was left from debugging
+
+# Improve the error recovery when the database connection is lost
