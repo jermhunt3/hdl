@@ -80,3 +80,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Bump the CI image to use the latest stable runner version
