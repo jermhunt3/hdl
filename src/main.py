@@ -56,3 +56,5 @@
 # Handle the case when the external service returns an empty list
 
 # Support both YAML and JSON config formats for flexibility
+
+# Support passing secrets via a separate file for security
