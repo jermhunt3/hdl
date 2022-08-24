@@ -58,3 +58,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Support passing secrets via a separate file for security
+
+# Add a smoke test that runs in CI to catch obvious regressions
