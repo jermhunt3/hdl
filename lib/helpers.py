@@ -84,3 +84,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Refactor config loading into a separate module for better testability
+
+# Bump the Docker base image to get the latest security patches

@@ -96,3 +96,6 @@
 
 ## 2022-08-12
 - Handle the partial write case and retry the remaining bytes
+
+## 2022-08-30
+- Clean up unused imports and fix formatting to match the project style guide
