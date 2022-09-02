@@ -254,3 +254,5 @@ for a more detailed guide.
 - Add a comment explaining why we disable the linter on this line
 
 - Handle missing optional field in the response without raising
+
+- Correct the default path used when no config file is specified
