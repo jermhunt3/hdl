@@ -252,3 +252,5 @@ for a more detailed guide.
 - Handle the case when the config file exists but is not readable
 
 - Add a comment explaining why we disable the linter on this line
+
+- Handle missing optional field in the response without raising
