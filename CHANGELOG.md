@@ -99,3 +99,6 @@
 
 ## 2022-08-30
 - Clean up unused imports and fix formatting to match the project style guide
+
+## 2022-09-02
+- Handle edge case when the response body is empty but status is 200
