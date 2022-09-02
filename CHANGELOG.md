@@ -102,3 +102,6 @@
 
 ## 2022-09-02
 - Handle edge case when the response body is empty but status is 200
+
+## 2022-09-02
+- Fix race condition in the cache that could return stale data under load
