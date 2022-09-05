@@ -60,3 +60,5 @@
 # Support passing secrets via a separate file for security
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Bump minimum Python version to 3.10 and update type hints accordingly

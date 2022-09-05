@@ -68,3 +68,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Support optional config file path via env var for easier deployment
+
+# Update the example config with all available options and comments
