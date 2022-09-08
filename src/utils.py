@@ -70,3 +70,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Update the example config with all available options and comments
+
+# Simplify the auth flow by using a single token source

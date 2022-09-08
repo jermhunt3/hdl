@@ -64,3 +64,5 @@
 # Support passing secrets via a separate file for security
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Fix incorrect type hint that was causing mypy to fail in CI
