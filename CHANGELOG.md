@@ -108,3 +108,6 @@
 
 ## 2022-09-08
 - Improve the error recovery when the database connection is lost
+
+## 2022-09-08
+- Update dependencies and resolve compatibility warning from pytest

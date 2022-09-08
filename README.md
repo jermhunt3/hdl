@@ -262,3 +262,5 @@ for a more detailed guide.
 - Handle the duplicate key case by merging the values instead of failing
 
 - Adjust buffer size for the stream reader to reduce memory usage
+
+- Handle edge case when the response body is empty but status is 200
