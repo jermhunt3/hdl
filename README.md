@@ -256,3 +256,5 @@ for a more detailed guide.
 - Handle missing optional field in the response without raising
 
 - Correct the default path used when no config file is specified
+
+- Refactor the helper to accept an optional callback for progress
