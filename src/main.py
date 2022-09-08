@@ -62,3 +62,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Clean up the commented-out code that was left from debugging
