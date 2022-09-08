@@ -260,3 +260,5 @@ for a more detailed guide.
 - Refactor the helper to accept an optional callback for progress
 
 - Handle the duplicate key case by merging the values instead of failing
+
+- Adjust buffer size for the stream reader to reduce memory usage
