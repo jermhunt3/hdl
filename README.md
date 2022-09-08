@@ -258,3 +258,5 @@ for a more detailed guide.
 - Correct the default path used when no config file is specified
 
 - Refactor the helper to accept an optional callback for progress
+
+- Handle the duplicate key case by merging the values instead of failing

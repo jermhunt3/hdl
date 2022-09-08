@@ -105,3 +105,6 @@
 
 ## 2022-09-02
 - Fix race condition in the cache that could return stale data under load
+
+## 2022-09-08
+- Improve the error recovery when the database connection is lost
