@@ -74,3 +74,5 @@
 # Simplify the auth flow by using a single token source
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Remove the deprecated wrapper and use the library API directly
