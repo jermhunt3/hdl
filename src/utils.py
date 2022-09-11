@@ -76,3 +76,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Implement proper cleanup of resources when the process receives SIGTERM
