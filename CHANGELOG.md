@@ -111,3 +111,6 @@
 
 ## 2022-09-08
 - Update dependencies and resolve compatibility warning from pytest
+
+## 2022-09-14
+- Update README with installation steps and environment variable documentation
