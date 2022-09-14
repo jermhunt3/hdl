@@ -78,3 +78,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Add integration tests for the new export endpoint

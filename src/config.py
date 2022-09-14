@@ -66,3 +66,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Update the contributing guide with the new review process
