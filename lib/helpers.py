@@ -90,3 +90,5 @@
 # Support environment-specific overrides via separate config files
 
 # Update the deployment docs with the new environment variables
+
+# Update dependencies and resolve compatibility warning from pytest

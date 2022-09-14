@@ -68,3 +68,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Update the contributing guide with the new review process
+
+# Improve the error recovery when the database connection is lost
