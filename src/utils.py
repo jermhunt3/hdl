@@ -80,3 +80,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Add integration tests for the new export endpoint
+
+# Add a small delay between retries to avoid thundering herd
