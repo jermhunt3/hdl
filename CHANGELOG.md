@@ -117,3 +117,6 @@
 
 ## 2022-09-23
 - Update the API docs with the new query parameters and examples
+
+## 2022-09-23
+- Adjust buffer size for the stream reader to reduce memory usage
