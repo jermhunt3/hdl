@@ -94,3 +94,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Update the changelog with the fixes included in this release
+
+# Add a comment explaining why we disable the linter on this line
