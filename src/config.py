@@ -72,3 +72,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Refactor the data layer to separate read and write paths
+
+# Update the example config with all available options and comments

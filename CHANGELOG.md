@@ -114,3 +114,6 @@
 
 ## 2022-09-14
 - Update README with installation steps and environment variable documentation
+
+## 2022-09-23
+- Update the API docs with the new query parameters and examples
