@@ -96,3 +96,5 @@
 # Update the changelog with the fixes included in this release
 
 # Add a comment explaining why we disable the linter on this line
+
+# Adjust the threshold so we only log when it's actually an issue

@@ -264,3 +264,5 @@ for a more detailed guide.
 - Adjust buffer size for the stream reader to reduce memory usage
 
 - Handle edge case when the response body is empty but status is 200
+
+- Simplify the validation flow by reusing the same schema
