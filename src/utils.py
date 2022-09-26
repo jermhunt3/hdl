@@ -86,3 +86,5 @@
 # Update the contributing guide with the new review process
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Adjust the pool size to match the actual concurrency we need

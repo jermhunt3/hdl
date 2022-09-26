@@ -92,3 +92,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Support environment-specific overrides via separate config files
+
+# Handle timeout gracefully and return a clear error to the caller
