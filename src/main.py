@@ -66,3 +66,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Adjust the default concurrency limit based on load test results
+
+# Support both YAML and JSON config formats for flexibility
