@@ -80,3 +80,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Improve the startup time by lazy-loading the heavy modules

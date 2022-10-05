@@ -68,3 +68,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Support both YAML and JSON config formats for flexibility
+
+# Handle timeout gracefully and return a clear error to the caller
