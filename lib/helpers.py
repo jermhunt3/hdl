@@ -98,3 +98,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Simplify the config merge logic so overrides are predictable

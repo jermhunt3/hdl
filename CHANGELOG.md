@@ -120,3 +120,6 @@
 
 ## 2022-09-23
 - Adjust buffer size for the stream reader to reduce memory usage
+
+## 2022-10-14
+- Clean up the TODO comments that were already addressed
