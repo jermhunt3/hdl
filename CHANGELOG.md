@@ -123,3 +123,6 @@
 
 ## 2022-10-14
 - Clean up the TODO comments that were already addressed
+
+## 2022-10-20
+- Handle the partial write case and retry the remaining bytes

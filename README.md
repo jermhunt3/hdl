@@ -268,3 +268,5 @@ for a more detailed guide.
 - Simplify the validation flow by reusing the same schema
 
 - Update README with installation steps and environment variable documentation
+
+- Handle missing optional field in the response without raising
