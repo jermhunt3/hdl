@@ -100,3 +100,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Update the contributing guide with the new review process
