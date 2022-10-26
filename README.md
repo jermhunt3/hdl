@@ -270,3 +270,5 @@ for a more detailed guide.
 - Update README with installation steps and environment variable documentation
 
 - Handle missing optional field in the response without raising
+
+- Update the example config with all available options and comments
