@@ -82,3 +82,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Improve the setup script to check for required tools before running
